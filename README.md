@@ -1,5 +1,8 @@
 # TechStore — Loja Virtual (demonstração)
 
+**[▶ Ver demo ao vivo](https://loja-virtual-techstore.vercel.app)** · [Portfólio](https://portfolio-ruan-oliveira.vercel.app)
+
+
 Mini e-commerce front-end de uma loja fictícia de tecnologia e acessórios, feito em **React + TypeScript + Vite** como projeto de portfólio.
 
 > **Aviso:** é uma demonstração. Os produtos, preços e a loja são fictícios, nenhum pagamento real é feito e nenhuma entrega acontece. O checkout é simulado e pede apenas dados fictícios.
